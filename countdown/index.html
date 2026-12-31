@@ -155,7 +155,7 @@
   .tile.wedding:not(.loaded):hover img.wedding-sticker{ transform:translateY(0) rotate(-8deg) scale(1.06); transition:transform .25s ease; }
 
   /* ---------- Wedding tile tap: speech bubble + red circle on 1 Dec ----------
-     Tap the sticker → it spins → a bubble pops up saying "Please RSVP by Dec 1!"
+     Tap the sticker → it spins → a bubble pops up saying "Please RSVP by Jan 20!"
      → a red marker circle draws itself around the 1 Dec tile. */
   .grid{ position:relative; }            /* bubble + circle are placed relative to the grid */
   .rsvp-bubble{
@@ -477,8 +477,8 @@
   // ---------- Wedding tile: spin the sticker, bubble, then circle 1 Dec ----------
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   // Bubble words. The <a> part becomes the link to the RSVP form on the home page.
-  const RSVP_HTML = 'Please <a href="../#rsvp">RSVP</a> by Dec 1!';
-  const RSVP_TILE_LABEL = '1 Dec';          // the tile that gets circled
+  const RSVP_HTML = 'Please <a href="../#rsvp">RSVP</a> by Jan 20!';
+  const RSVP_TILE_LABEL = '20 Jan';          // the tile that gets circled
   let spinning = false, hideTimer = null, bubble = null, circle = null;
 
   function clearRsvp(){
